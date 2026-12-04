@@ -41,6 +41,9 @@
     .photo-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:20px; }
     figure { margin:0; }
     figure img { width:100%; aspect-ratio:4/3; object-fit:cover; background:var(--dark); border:1px solid var(--border); }
+    .photo-grid.full-photos img { display:block; aspect-ratio:auto; height:auto; }
+    .photo-grid.single-photo { grid-template-columns:minmax(0,1fr); max-width:640px; }
+    .week .photo-grid + p { margin-top:24px; }
     figcaption { color:var(--muted); font-size:12px; line-height:1.45; padding-top:7px; }
     footer { border-top:1px solid var(--border); padding:22px 24px; color:var(--muted); text-align:center; font-size:12px; }
     @media(max-width:620px) { header{height:76px}.links{gap:16px;font-size:10px}.links a:not(.current){display:none}nav{width:calc(100% - 32px)}main{padding:38px 16px 70px}.photo-grid{grid-template-columns:1fr}.month > summary{font-size:27px;padding:16px}.month-content{padding:4px 16px 18px} }
@@ -125,8 +128,53 @@
 
       <section class="archive" aria-label="Team updates by month">
         <details class="month" open>
+          <summary>December 2026</summary>
+          <div class="month-content">
+            <section class="week">
+              <h2>Week 16</h2>
+              <p>The avionics team conducted a lights visibility tests at 1:15pm on Tuesday, with green and red lights signaled at a distance of 1000 ft. A rig was assembled for future drone testing at higher altitudes.</p>
+              <div class="photo-grid full-photos">
+                <figure><img src="assets/images/greenlight.jpg" alt="Green light visibility test at a distance of 1000 ft" loading="lazy" /></figure>
+                <figure><img src="assets/images/redlight.jpg" alt="Red light visibility test at a distance of 1000 ft" loading="lazy" /></figure>
+                <figure><img src="assets/images/dronerig.jpg" alt="Rig assembled for future drone testing" loading="lazy" /></figure>
+                <figure><img src="assets/images/dronerig2.jpg" alt="Second view of the drone testing rig" loading="lazy" /></figure>
+                <figure><img src="assets/images/sunposition.jpg" alt="Sun position during the afternoon lights visibility test" loading="lazy" /></figure>
+                <figure><img src="assets/images/distancetest.png" alt="Distance reference for the avionics lights visibility test" loading="lazy" /></figure>
+              </div>
+              <p>The team acquired an H2D printer and successfully printed a benchy. This was to prepare for printing our aircraft components at sufficient quality.</p>
+              <div class="photo-grid full-photos">
+                <figure><img src="assets/images/h2d.jpg" alt="The team's H2D 3D printer" loading="lazy" /></figure>
+                <figure><img src="assets/images/hd2benchy.jpg" alt="Completed Benchy test print inside the H2D printer" loading="lazy" /></figure>
+              </div>
+            </section>
+          </div>
+        </details>
+
+        <details class="month">
           <summary>November 2026</summary>
           <div class="month-content">
+            <section class="week">
+              <h2>Week 15</h2>
+              <p>The fabrication team laser cut balsa ribs for the wing using the Super Fab Lab facility on campus.</p>
+              <div class="photo-grid full-photos single-photo">
+                <figure><img src="assets/images/ribs.jpg" alt="Laser-cut balsa wing ribs made at the campus Super Fab Lab" loading="lazy" /></figure>
+              </div>
+            </section>
+            <section class="week">
+              <h2>Week 14</h2>
+              <p>The team officially qualified for the competition! We will be attending the Design Build Fly competition 2027 happening April 15th-18th this spring. Thank you to all our advisor, sponsors, supporters, alumni, and club members who got us to this point.</p>
+              <div class="photo-grid full-photos single-photo">
+                <figure><img src="assets/images/proposalresults.png" alt="2026–27 Design Build Fly proposal results showing UNC Charlotte qualified with a score of 72" loading="lazy" /></figure>
+              </div>
+            </section>
+            <section class="week">
+              <h2>Week 13</h2>
+              <p>The team presented their Preliminary Design Review this week.</p>
+              <div class="photo-grid full-photos">
+                <figure><img src="assets/images/PDR.jpg" alt="The team's Preliminary Design Review presentation" loading="lazy" /></figure>
+                <figure><img src="assets/images/ironbird.png" alt="Ironbird aircraft design rendering" loading="lazy" /></figure>
+              </div>
+            </section>
             <section class="week">
               <h2>Week 12</h2>
               <p>This week, the Avionics team plans to conduct a visibility test between LED strips and chip on board lights.</p>

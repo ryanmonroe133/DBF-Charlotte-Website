@@ -53,7 +53,7 @@
     #navbar.scrolled { background:rgba(9,10,12,.72); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); box-shadow:0 1px 0 var(--border); }
     .nav-inner { display:flex; align-items:center; justify-content:space-between; height:var(--nav-h); width:100%; padding:0 40px; max-width:1440px; margin:0 auto; }
     .nav-logo { display:flex; align-items:center; gap:10px; }
-    .logo-img { height:100px; width:auto; object-fit:contain; }
+    .logo-img { height:70px; width:auto; object-fit:contain; }
     .nav-links { display:flex; align-items:center; gap:clamp(12px,2vw,30px); }
     .nav-links a { font-size:clamp(9px,.9vw,13px); font-weight:500; letter-spacing:.06em; color:rgba(255,255,255,.75); text-transform:uppercase; position:relative; transition:color .2s ease; white-space:nowrap; }
     .nav-links a::after { content:''; position:absolute; left:0; right:100%; bottom:-4px; height:1.5px; background:var(--accent); transition:right .25s var(--ease-out); }
@@ -79,7 +79,7 @@
     @media(max-width:768px) {
       :root { --nav-h:96px; }
       .nav-inner { padding:0 22px; }
-      .logo-img { height:84px; }
+      .logo-img { height:56px; }
       .nav-links { display:none; }
       .hamburger { display:flex; }
       .mobile-menu { display:flex; }
